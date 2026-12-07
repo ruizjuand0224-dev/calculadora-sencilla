@@ -18,3 +18,8 @@ Calculadora web con operaciones aritméticas básicas, hecha con HTML, CSS y Jav
 - JavaScript - Lógica de operaciones
 
 ### 📁 Estructura del proyecto
+calculadora-sencilla/
+├── index.html   # Estructura de la calculadora
+├── style.css    # Estilos y diseño
+├── script.js    # Lógica y operaciones
+└── README.md    # Documentación
